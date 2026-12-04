@@ -1,0 +1,46 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.sqlite3
+*.sqlite3-*
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.venv*/
+venv*/
+virtualenv*/
+.virtualenv*/
+.envrc
+.idea/
+.vscode/
+*.iml
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python caches and build output
+*.py[cod]
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+.eggs/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Local databases and sidecars
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# OS metadata
+.DS_Store
